@@ -930,7 +930,7 @@ h2.section small { color: #ffe2a8; }
 @font-face { font-family: "Bagel Fat One"; src: url("fonts/bagel-fat-one-latin-400-normal.woff2") format("woff2"); font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
 @font-face { font-family: "Bagel Fat One"; src: url("fonts/bagel-fat-one-latin-ext-400-normal.woff2") format("woff2"); font-display: swap; unicode-range: U+0100-02BA, U+1E00-1EFF, U+20A0-20C0; }
 :root:not([data-habillage="off"]) {
-  --jaune: #ffc21a;        /* jaune mangue */
+  --jaune: #ffd23f;        /* jaune mangue */
   --brand: #e83f8b;        /* fuchsia */
   --brand-dark: #a81f5e;
   --fuchsia: #e83f8b;
